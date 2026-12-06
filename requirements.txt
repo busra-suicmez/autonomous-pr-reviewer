@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+httpx
+celery
+redis
+sqlalchemy
+psycopg[binary]
+pgvector
+langgraph
+langchain-google-genai
+pytest
