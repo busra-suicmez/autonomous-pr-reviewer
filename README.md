@@ -4,6 +4,7 @@ GitHub Pull Request'lerini açıldığı anda gerçek zamanlı olarak dinleyen, 
 
 ## 🏗️ Sistem Mimarisi
 
+```text
 GitHub Webhook (HMAC-SHA256)
        │
        ▼
